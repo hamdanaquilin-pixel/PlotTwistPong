@@ -1,0 +1,6 @@
+{
+  "name": "Plot Twist Pong",
+  "description": "An arcade Pong game with unexpected plot twists, gravity shifts, boss battles, multi-ball madness, and story events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
